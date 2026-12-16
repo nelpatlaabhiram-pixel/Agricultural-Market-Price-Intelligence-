@@ -1,0 +1,6 @@
+{
+  "name": "MandiPulse — Agriculture Market Price Intelligence",
+  "description": "Accessible crop market prices, trend forecasts, nearby market comparisons, and price alerts for farmers, traders, and agricultural cooperatives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
